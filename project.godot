@@ -34,6 +34,11 @@ window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 window/vsync/vsync_mode=0
 
+[gui]
+
+theme/custom="uid://bqeil5ph5qg3v"
+theme/custom_font="uid://dc5wu3it3mymk"
+
 [input]
 
 cam_forward={

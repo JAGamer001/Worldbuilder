@@ -2,13 +2,13 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://dnb27p5utl7rm"
-path="res://.godot/imported/Raleway-Regular 24 SD.ttf-34bbda08aa1f8f9162d0bf5f5d5de29d.fontdata"
+uid="uid://dc5wu3it3mymk"
+path="res://.godot/imported/JAG's Handwritten.ttf-d3f8c69915d5470c79b95bace5ffb8f7.fontdata"
 
 [deps]
 
-source_file="res://gui/fonts/Raleway-Regular 24 SD.ttf"
-dest_files=["res://.godot/imported/Raleway-Regular 24 SD.ttf-34bbda08aa1f8f9162d0bf5f5d5de29d.fontdata"]
+source_file="res://gui/fonts/JAG's Handwritten.ttf"
+dest_files=["res://.godot/imported/JAG's Handwritten.ttf-d3f8c69915d5470c79b95bace5ffb8f7.fontdata"]
 
 [params]
 
@@ -22,7 +22,7 @@ msdf_size=48
 allow_system_fallback=true
 force_autohinter=false
 modulate_color_glyphs=false
-hinting=1
+hinting=3
 subpixel_positioning=4
 keep_rounding_remainders=true
 oversampling=0.0

@@ -1,0 +1,199 @@
+[gd_scene format=3 uid="uid://cv7y1th0xkkyx"]
+
+[ext_resource type="Texture2D" uid="uid://cc5tqww81877j" path="res://textures/icons/play.png" id="2_hbk7p"]
+[ext_resource type="Script" uid="uid://c3iqu3qqodmv4" path="res://scripts/toolbar.gd" id="2_j4v8q"]
+[ext_resource type="Script" uid="uid://7343rk43hfbg" path="res://scripts/toolbox.gd" id="2_w8140"]
+[ext_resource type="Texture2D" uid="uid://yp7iu0iujwaq" path="res://textures/icons/undo.png" id="3_o7so7"]
+[ext_resource type="Texture2D" uid="uid://crbynjoxqd6ff" path="res://textures/icons/measuringTape.png" id="3_pyqal"]
+[ext_resource type="Texture2D" uid="uid://dosefb23ppys5" path="res://textures/icons/redo.png" id="4_8c15f"]
+[ext_resource type="Texture2D" uid="uid://7r3fl8fote7l" path="res://textures/icons/hammer.png" id="4_row0f"]
+[ext_resource type="Texture2D" uid="uid://ssunltja10ng" path="res://textures/icons/paintbrush.png" id="5_j4v8q"]
+[ext_resource type="Texture2D" uid="uid://byxi3sm1p2x11" path="res://textures/icons/scissors.png" id="5_qb16y"]
+[ext_resource type="Texture2D" uid="uid://c2siax8wl7w1q" path="res://textures/icons/copy.png" id="6_dgpkn"]
+[ext_resource type="Texture2D" uid="uid://dix7hnxcemcgv" path="res://textures/icons/trowel.png" id="6_urjgy"]
+[ext_resource type="Texture2D" uid="uid://btn0hvha5xfsl" path="res://textures/icons/paste.png" id="7_ckgli"]
+[ext_resource type="Texture2D" uid="uid://6xqsbfia1s7d" path="res://textures/icons/wrench.png" id="7_w8140"]
+[ext_resource type="Texture2D" uid="uid://b0lrfpk1jf3n6" path="res://textures/icons/grid1.png" id="8_dgpkn"]
+[ext_resource type="Texture2D" uid="uid://cx15pnq2k1wqo" path="res://textures/icons/lasso.png" id="8_fxxxl"]
+[ext_resource type="Theme" uid="uid://bqeil5ph5qg3v" path="res://gui/default.tres" id="10_j4v8q"]
+[ext_resource type="Script" uid="uid://b1sgq4k4c02wy" path="res://scripts/extra_buttons.gd" id="11_urjgy"]
+
+[node name="EditorHUD" type="Control" unique_id=542601307]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Toolbox" type="TabContainer" parent="." unique_id=1792499092]
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -508.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_constants/side_margin = 0
+theme_override_constants/icon_max_width = 30
+tab_alignment = 2
+script = ExtResource("2_w8140")
+
+[node name="Toolbar" type="HBoxContainer" parent="." unique_id=287324576]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 678.0
+offset_top = -155.0
+offset_right = -678.0
+offset_bottom = -72.0
+grow_horizontal = 2
+grow_vertical = 0
+script = ExtResource("2_j4v8q")
+metadata/_edit_group_ = true
+
+[node name="Measuring Tape" type="Button" parent="Toolbar" unique_id=664279446]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/icon_max_width = 75
+toggle_mode = true
+icon = ExtResource("3_pyqal")
+icon_alignment = 1
+
+[node name="Hammer" type="Button" parent="Toolbar" unique_id=545655127]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/icon_max_width = 75
+toggle_mode = true
+icon = ExtResource("4_row0f")
+icon_alignment = 1
+
+[node name="Paintbrush" type="Button" parent="Toolbar" unique_id=1947824477]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/icon_max_width = 75
+toggle_mode = true
+icon = ExtResource("5_j4v8q")
+icon_alignment = 1
+
+[node name="Trowel" type="Button" parent="Toolbar" unique_id=1897880841]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/icon_max_width = 75
+toggle_mode = true
+icon = ExtResource("6_urjgy")
+icon_alignment = 1
+
+[node name="Wrench" type="Button" parent="Toolbar" unique_id=1661936877]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/icon_max_width = 75
+toggle_mode = true
+icon = ExtResource("7_w8140")
+icon_alignment = 1
+
+[node name="Lasso" type="Button" parent="Toolbar" unique_id=514762080]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/icon_max_width = 75
+toggle_mode = true
+icon = ExtResource("8_fxxxl")
+icon_alignment = 1
+
+[node name="SelectedTool" type="Label" parent="." unique_id=1770932338]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -81.0
+offset_top = -76.0
+offset_right = 80.0
+offset_bottom = -11.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("10_j4v8q")
+theme_override_font_sizes/font_size = 50
+text = "null"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SelectedExtra" type="Label" parent="." unique_id=1379234337]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -716.0
+offset_top = -983.0
+offset_right = -555.0
+offset_bottom = -923.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("10_j4v8q")
+theme_override_font_sizes/font_size = 60
+text = "null"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ExtraButtons" type="HBoxContainer" parent="." unique_id=1543124389]
+layout_mode = 1
+offset_left = 23.0
+offset_top = 22.0
+offset_right = 592.0
+offset_bottom = 105.0
+script = ExtResource("11_urjgy")
+
+[node name="Play" type="Button" parent="ExtraButtons" unique_id=132589006]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/icon_max_width = 75
+icon = ExtResource("2_hbk7p")
+icon_alignment = 1
+
+[node name="Undo" type="Button" parent="ExtraButtons" unique_id=857091125]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/icon_max_width = 75
+icon = ExtResource("3_o7so7")
+icon_alignment = 1
+
+[node name="Redo" type="Button" parent="ExtraButtons" unique_id=367010772]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/icon_max_width = 75
+icon = ExtResource("4_8c15f")
+icon_alignment = 1
+
+[node name="Cut" type="Button" parent="ExtraButtons" unique_id=501615523]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/icon_max_width = 75
+icon = ExtResource("5_qb16y")
+icon_alignment = 1
+
+[node name="Copy" type="Button" parent="ExtraButtons" unique_id=1623286927]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/icon_max_width = 75
+icon = ExtResource("6_dgpkn")
+icon_alignment = 1
+
+[node name="Paste" type="Button" parent="ExtraButtons" unique_id=1408512407]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/icon_max_width = 75
+icon = ExtResource("7_ckgli")
+icon_alignment = 1
+
+[node name="Grid" type="Button" parent="ExtraButtons" unique_id=1509065867]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/icon_max_width = 75
+icon = ExtResource("8_dgpkn")
+icon_alignment = 1

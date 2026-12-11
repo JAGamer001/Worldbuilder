@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://3qcppmcr1ill"]
 
-[ext_resource type="Texture2D" uid="uid://bink4562bvjys" path="res://textures/test.png" id="1_rwgxs"]
-[ext_resource type="PackedScene" uid="uid://b5wxpoiiefx12" path="res://prefabs/camera.tscn" id="2_4wyf3"]
-[ext_resource type="PackedScene" uid="uid://cv7y1th0xkkyx" path="res://prefabs/gui/editor_hud.tscn" id="3_4wyf3"]
+[ext_resource type="Texture2D" uid="uid://bink4562bvjys" path="res://textures/test.png" id="1_ba0ut"]
+[ext_resource type="PackedScene" uid="uid://b5wxpoiiefx12" path="res://prefabs/camera.tscn" id="2_q68jb"]
+[ext_resource type="PackedScene" uid="uid://cv7y1th0xkkyx" path="res://prefabs/gui/editor_hud.tscn" id="3_xg7d5"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_hylyb"]
-panorama = ExtResource("1_rwgxs")
+panorama = ExtResource("1_ba0ut")
 
 [sub_resource type="Sky" id="Sky_e37wx"]
 sky_material = SubResource("PanoramaSkyMaterial_hylyb")
@@ -25,7 +25,7 @@ ssao_enabled = true
 [sub_resource type="BoxShape3D" id="BoxShape3D_4wyf3"]
 size = Vector3(2, 0, 2)
 
-[node name="World" type="Node3D" unique_id=1889521288]
+[node name="Editor" type="Node3D" unique_id=1889521288]
 
 [node name="Enviro" type="WorldEnvironment" parent="." unique_id=293082365]
 environment = SubResource("Environment_nnsk1")
@@ -46,11 +46,11 @@ shadow_enabled = true
 shadow_blur = 0.0
 directional_shadow_blend_splits = true
 
-[node name="Cam" parent="." unique_id=1290889784 instance=ExtResource("2_4wyf3")]
+[node name="Cam" parent="." unique_id=1290889784 instance=ExtResource("2_q68jb")]
 
 [node name="GUI" type="CanvasLayer" parent="." unique_id=1378368865]
 
-[node name="EditorHUD" parent="GUI" unique_id=542601307 instance=ExtResource("3_4wyf3")]
+[node name="EditorHUD" parent="GUI" unique_id=542601307 instance=ExtResource("3_xg7d5")]
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=2011713363]
 transform = Transform3D(50, 0, 0, 0, 1, 0, 0, 0, 50, 0, 0, 0)

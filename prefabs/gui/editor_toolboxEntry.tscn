@@ -1,8 +1,16 @@
 [gd_scene format=3 uid="uid://badxpehorbe8e"]
 
+[ext_resource type="Theme" uid="uid://bqeil5ph5qg3v" path="res://gui/default.tres" id="1_0pyfe"]
 [ext_resource type="Texture2D" uid="uid://bink4562bvjys" path="res://textures/test.png" id="1_c7o7u"]
 
 [node name="Button" type="Button" unique_id=1396118069]
+offset_right = 83.0
+offset_bottom = 83.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("1_0pyfe")
+theme_type_variation = &"ToolboxEntry"
 theme_override_constants/icon_max_width = 75
+text = "text"
 icon = ExtResource("1_c7o7u")
 icon_alignment = 1

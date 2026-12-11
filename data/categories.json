@@ -30,9 +30,6 @@
 		"icon":"icons/paint.png",
 		"sections":
 			[
-				"Basics",
-				"Grayscale",
-				"Neons"
 			]
 	}
 ]
