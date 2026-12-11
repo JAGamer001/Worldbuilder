@@ -31,5 +31,15 @@
 		"sections":
 			[
 			]
+	},
+	{
+		"name":"Particles",
+		"icon":"icons/paint.png",
+		"sections":
+			[
+				"Fire",
+				"Water",
+				"Explosion"
+			]
 	}
 ]
