@@ -4,11 +4,15 @@ var category_scene: PackedScene = preload("res://prefabs/gui/editor_category.tsc
 var section_scene: PackedScene = preload("res://prefabs/gui/editor_section.tscn")
 var toolboxEntry_scene: PackedScene = preload("res://prefabs/gui/editor_toolboxEntry.tscn")
 
+var categoryName = "Colors"
+var colorsDirectory = "res://data/colors/"
+
 var activeTool = "Measuring Tape"
 
 func _ready() -> void:
 	category_setup()
 	toolbox_setup()
+	color_setup()
 
 func category_setup():
 	var categories = Reusables.load_json_file("res://data/categories.json")
@@ -27,7 +31,7 @@ func category_setup():
 			var section := section_scene.instantiate()
 			
 			section.name = data
-			node.add_child(section)
+			node.get_node("SectionContainer").add_child(section)
 			
 			var section_label := section.get_node("Label")
 			section_label.text = data
@@ -63,19 +67,75 @@ func toolbox_setup():
 				file_name = dir.get_next()
 				continue
 			
-			var section = category.get_node_or_null(section_name)
+			var section = category.get_node_or_null("SectionContainer/" + section_name)
+
+			if section == null:
+				push_error("the section " + section_name + " doesn't exist, idiot, im going to the next thing")
+				file_name = dir.get_next()
+				continue
+
+			var grid = section.get_node("GridContainer")
 			
 			if section == null:
 				push_error("the section " + section_name + " doesn't exist, idiot, im going to the next thing")
 				file_name = dir.get_next()
 				continue
 			
-			
 			var node = toolboxEntry_scene.instantiate()
 			
 			node.name = str(file_name)
-			section.add_child(node)
+			grid.add_child(node)
 			
 			node.text = str(block.get("name", "no name"))
 		file_name = dir.get_next()
 	print("toolbox is now populated")
+
+func color_setup():
+	# first get the category
+	var category = get_node_or_null(categoryName)
+	if category == null:
+		push_error("the category " + categoryName + " couldn't be found >:(")
+		return
+	
+	var sectionContainer = category.get_node("SectionContainer")
+	
+	var dir = DirAccess.open(colorsDirectory)
+	
+	if dir == null:
+		push_error("the directory " + colorsDirectory + " couldn't be found >:(")
+		return
+	
+	var files = dir.get_files()
+	
+	# for each file
+	for file_name in files:
+		if not file_name.ends_with(".json"):
+			continue
+		
+		var colors = Reusables.load_json_file(colorsDirectory + file_name)
+		
+		if colors == null:
+			continue
+		
+		# create a section
+		var section := section_scene.instantiate()
+		var grid = section.get_node("GridContainer")
+		
+		# name the section after the file
+		section.name = file_name.get_basename()
+		sectionContainer.add_child(section)
+		
+		var section_label = section.get_node("Label")
+		section_label.text = file_name.get_basename()
+		
+		# Populate section with colors
+		for hex in colors:
+			var node := toolboxEntry_scene.instantiate()
+			
+			node.name = str(hex)
+			grid.add_child(node)
+			
+			node.icon = load("res://textures/colorPreview.png")
+			node.add_theme_color_override("icon_normal_color", Color(str(hex)))
+	
+	print("colors are now populated")

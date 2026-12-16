@@ -1,8 +1,90 @@
 [gd_resource type="Theme" format=3 uid="uid://bqeil5ph5qg3v"]
 
+[ext_resource type="Texture2D" uid="uid://c05s122krrs7r" path="res://textures/gui/button.png" id="1_hk87k"]
+[ext_resource type="Texture2D" uid="uid://d0rsd5l0n6dc0" path="res://textures/gui/buttonPressed.png" id="2_5isdu"]
+[ext_resource type="Texture2D" uid="uid://dnmnxdt4ealj7" path="res://textures/gui/base.png" id="3_2ux15"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2ux15"]
+texture = ExtResource("1_hk87k")
+texture_margin_left = 11.0
+texture_margin_top = 11.0
+texture_margin_right = 11.0
+texture_margin_bottom = 11.0
+modulate_color = Color(0.35000002, 0.81583333, 1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5uxnh"]
+texture = ExtResource("1_hk87k")
+texture_margin_left = 11.0
+texture_margin_top = 11.0
+texture_margin_right = 11.0
+texture_margin_bottom = 11.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mpavw"]
+texture = ExtResource("2_5isdu")
+texture_margin_left = 11.0
+texture_margin_top = 11.0
+texture_margin_right = 11.0
+texture_margin_bottom = 11.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j4v8q"]
+texture = ExtResource("3_2ux15")
+texture_margin_left = 11.0
+texture_margin_top = 11.0
+texture_margin_right = 11.0
+texture_margin_bottom = 11.0
+modulate_color = Color(1, 1, 1, 0.57254905)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_urjgy"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2ux15"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5uxnh"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mpavw"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fgkix"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_imh36"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2to0f"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_meju6"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_disb0"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fijbn"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1elgn"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
 [resource]
+Button/styles/hover = SubResource("StyleBoxTexture_2ux15")
+Button/styles/normal = SubResource("StyleBoxTexture_5uxnh")
+Button/styles/pressed = SubResource("StyleBoxTexture_mpavw")
 Label/colors/font_color = Color(1, 1, 1, 1)
 Label/colors/font_outline_color = Color(0, 0, 0, 1)
 Label/constants/outline_size = 10
+TabContainer/styles/panel = SubResource("StyleBoxTexture_j4v8q")
 ToolboxEntry/base_type = &"Button"
 ToolboxEntry/font_sizes/font_size = 32
+ToolboxEntry/styles/disabled = SubResource("StyleBoxFlat_urjgy")
+ToolboxEntry/styles/disabled_mirrored = SubResource("StyleBoxFlat_2ux15")
+ToolboxEntry/styles/focus = SubResource("StyleBoxFlat_5uxnh")
+ToolboxEntry/styles/hover = SubResource("StyleBoxFlat_mpavw")
+ToolboxEntry/styles/hover_mirrored = SubResource("StyleBoxFlat_fgkix")
+ToolboxEntry/styles/hover_pressed = SubResource("StyleBoxFlat_imh36")
+ToolboxEntry/styles/hover_pressed_mirrored = SubResource("StyleBoxFlat_2to0f")
+ToolboxEntry/styles/normal = SubResource("StyleBoxFlat_meju6")
+ToolboxEntry/styles/normal_mirrored = SubResource("StyleBoxFlat_disb0")
+ToolboxEntry/styles/pressed = SubResource("StyleBoxFlat_fijbn")
+ToolboxEntry/styles/pressed_mirrored = SubResource("StyleBoxFlat_1elgn")

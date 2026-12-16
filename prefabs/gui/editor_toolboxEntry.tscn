@@ -11,6 +11,5 @@ size_flags_vertical = 4
 theme = ExtResource("1_0pyfe")
 theme_type_variation = &"ToolboxEntry"
 theme_override_constants/icon_max_width = 75
-text = "text"
 icon = ExtResource("1_c7o7u")
 icon_alignment = 1

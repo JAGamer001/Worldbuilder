@@ -1,14 +1,14 @@
 extends Node
 
 func load_json_file(file):
-	var file2 := FileAccess.open(file, FileAccess.READ)
+	var dir := FileAccess.open(file, FileAccess.READ)
 	
-	if file2 == null:
-		push_error("idfk the json file is null")
+	if dir == null:
+		push_error("idfk the json file " + file + " is null")
 		return null
 	
 	var json := JSON.new()
-	var error := json.parse(file2.get_as_text())
+	var error := json.parse(dir.get_as_text())
 	
 	if error != OK:
 		push_error("sum bs json error at %d: %s" % [
@@ -18,3 +18,6 @@ func load_json_file(file):
 		return
 	
 	return json.data
+
+func load_folder(folder_dir: String, deep: bool):
+	pass

@@ -1,4 +1,12 @@
 [gd_scene format=3 uid="uid://bpw44jcxdahgd"]
 
-[node name="Category" type="VBoxContainer" unique_id=1647922323]
-metadata/_tab_index = 0
+[node name="Category" type="ScrollContainer" unique_id=180580393]
+offset_right = 40.0
+offset_bottom = 40.0
+size_flags_horizontal = 19
+size_flags_vertical = 19
+
+[node name="SectionContainer" type="VBoxContainer" parent="." unique_id=1818692463]
+layout_mode = 2
+size_flags_horizontal = 19
+size_flags_vertical = 19
