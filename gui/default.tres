@@ -26,13 +26,20 @@ texture_margin_top = 11.0
 texture_margin_right = 11.0
 texture_margin_bottom = 11.0
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j4v8q"]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fgkix"]
 texture = ExtResource("3_2ux15")
 texture_margin_left = 11.0
 texture_margin_top = 11.0
 texture_margin_right = 11.0
 texture_margin_bottom = 11.0
 modulate_color = Color(1, 1, 1, 0.57254905)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_imh36"]
+texture = ExtResource("3_2ux15")
+texture_margin_left = 11.0
+texture_margin_top = 11.0
+texture_margin_right = 11.0
+texture_margin_bottom = 11.0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_urjgy"]
 bg_color = Color(0.6, 0.6, 0.6, 0)
@@ -74,7 +81,8 @@ Button/styles/pressed = SubResource("StyleBoxTexture_mpavw")
 Label/colors/font_color = Color(1, 1, 1, 1)
 Label/colors/font_outline_color = Color(0, 0, 0, 1)
 Label/constants/outline_size = 10
-TabContainer/styles/panel = SubResource("StyleBoxTexture_j4v8q")
+TabContainer/styles/panel = SubResource("StyleBoxTexture_fgkix")
+TabContainer/styles/tab_unselected = SubResource("StyleBoxTexture_imh36")
 ToolboxEntry/base_type = &"Button"
 ToolboxEntry/font_sizes/font_size = 32
 ToolboxEntry/styles/disabled = SubResource("StyleBoxFlat_urjgy")

@@ -5,27 +5,9 @@
 		"sections":
 			[
 				"Basic",
-				"Advanced"
 			]
 	},
-	{
-		"name":"Materials",
-		"icon":"icons/shapes.png",
-		"sections":
-			[
-				"Terrain"
-			]
-	},
-	{
-		"name":"Sounds",
-		"icon":"icons/sound.png",
-		"sections":
-			[
-				"People",
-				"Objects"
-			]
-	},
-	{
+		{
 		"name":"Colors",
 		"icon":"icons/paint.png",
 		"sections":
@@ -33,13 +15,35 @@
 			]
 	},
 	{
+		"name":"Textures",
+		"icon":"icons/shapes.png",
+		"sections":
+			[
+				"WIP"
+			]
+	},
+	{
+		"name":"Materials",
+		"icon":"icons/shapes.png",
+		"sections":
+			[
+				"WIP"
+			]
+	},
+	{
+		"name":"Sounds",
+		"icon":"icons/sound.png",
+		"sections":
+			[
+				"WIP",
+			]
+	},
+	{
 		"name":"Particles",
 		"icon":"icons/paint.png",
 		"sections":
 			[
-				"Fire",
-				"Water",
-				"Explosion"
+				"WIP",
 			]
 	}
 ]

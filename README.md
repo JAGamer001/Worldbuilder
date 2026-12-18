@@ -1,5 +1,9 @@
 # Worldbuilder
-**A community driven 3D sandbox game inspired by Blocksworld and other similar games.**
+Worldbuilder is a community driven 3D sandbox game built in Godot inspired by Blocksworld and other similar games. You can create games, animations, contraptions, vehicles, and all kinds of things, and eventually publish your worlds to the Arcade for others to play. 
+Worldbuilder is open source, meaning anybody can contribute and add new features via GitHub, and polls are often hosted within the Discord server to determine the direction of the game or whether new features are added.
+The game is also heavily data-driven, meaning adding extra content is very easy. You can add your own color palettes, maps, mods, or even resource packs, to customise your game.
+Later on, you'll be able to export your worlds as separate executables/games to potentially publish, so you can use Worldbuilder as your own game engine, with no royalties required.
+It also has a MS-Paint, hand-drawn aesthetic.
 
 Join the Discord server: https://discord.com/invite/akwqENkYBv
 

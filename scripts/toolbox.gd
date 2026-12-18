@@ -91,51 +91,63 @@ func toolbox_setup():
 	print("toolbox is now populated")
 
 func color_setup():
-	# first get the category
+	# get the color category
 	var category = get_node_or_null(categoryName)
 	if category == null:
-		push_error("the category " + categoryName + " couldn't be found >:(")
+		push_error("the category " + categoryName + " couldn't be found >:(") # just in case i type the wrong name
 		return
 	
 	var sectionContainer = category.get_node("SectionContainer")
 	
-	var dir = DirAccess.open(colorsDirectory)
+	# the directories to read custom color palettes from
+	var directories = [
+		colorsDirectory,
+		"user://%s/%s/" % [FileManagement.cc_folder_name, FileManagement.colors_folder_name]
+	]
 	
-	if dir == null:
-		push_error("the directory " + colorsDirectory + " couldn't be found >:(")
+	# check for cc directory
+	if not DirAccess.dir_exists_absolute(ProjectSettings.globalize_path(directories[1])): # assuming the second item in the index is the cc folder
+		push_error("the directory " + directories[1] + " couldn't be found >:(")
 		return
 	
-	var files = dir.get_files()
-	
-	# for each file
-	for file_name in files:
-		if not file_name.ends_with(".json"):
+	# iterate through directories
+	for directory in directories:
+		var dir = DirAccess.open(directory)
+		
+		if dir == null:
+			push_error("the directory " + directory + " couldn't be opened i guess")
 			continue
 		
-		var colors = Reusables.load_json_file(colorsDirectory + file_name)
+		var files = dir.get_files()
 		
-		if colors == null:
-			continue
-		
-		# create a section
-		var section := section_scene.instantiate()
-		var grid = section.get_node("GridContainer")
-		
-		# name the section after the file
-		section.name = file_name.get_basename()
-		sectionContainer.add_child(section)
-		
-		var section_label = section.get_node("Label")
-		section_label.text = file_name.get_basename()
-		
-		# Populate section with colors
-		for hex in colors:
-			var node := toolboxEntry_scene.instantiate()
+		# iterate through the files... epstein files...
+		for file_name in files:
+			if not file_name.ends_with(".json"):
+				continue
 			
-			node.name = str(hex)
-			grid.add_child(node)
+			var colors = Reusables.load_json_file(directory + file_name)
 			
-			node.icon = load("res://textures/colorPreview.png")
-			node.add_theme_color_override("icon_normal_color", Color(str(hex)))
+			if colors == null:
+				continue
+			
+			# create the relevant section
+			var section := section_scene.instantiate()
+			var grid = section.get_node("GridContainer")
+			
+			section.name = file_name.get_basename()
+			sectionContainer.add_child(section)
+			
+			var section_label = section.get_node("Label")
+			section_label.text = file_name.get_basename()
+			
+			# populate said section with colors
+			for hex in colors:
+				var node := toolboxEntry_scene.instantiate()
+				
+				node.name = str(hex)
+				grid.add_child(node)
+				
+				node.icon = load("res://textures/colorPreview.png")
+				node.add_theme_color_override("icon_normal_color", Color(str(hex)))
 	
 	print("colors are now populated")

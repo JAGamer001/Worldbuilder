@@ -23,7 +23,7 @@ config/icon="uid://cqhqao38uojmr"
 [autoload]
 
 Reusables="*uid://ch4hih06b0ky4"
-CustomContent="*uid://ch82ut2o3a0h8"
+FileManagement="*uid://ch82ut2o3a0h8"
 
 [display]
 
