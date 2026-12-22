@@ -1,9 +1,13 @@
 # Worldbuilder
-Worldbuilder is a community driven 3D sandbox game built in Godot inspired by Blocksworld and other similar games. You can create games, animations, contraptions, vehicles, and all kinds of things, and eventually publish your worlds to the Arcade for others to play. 
-Worldbuilder is open source, meaning anybody can contribute and add new features via GitHub, and polls are often hosted within the Discord server to determine the direction of the game or whether new features are added.
-The game is also heavily data-driven, meaning adding extra content is very easy. You can add your own color palettes, maps, mods, or even resource packs, to customise your game.
+Worldbuilder is a community driven, indie 3D sandbox game and game creation platform developed by JAGamer001 in the Godot engine, inspired by Blocksworld and other similar sandbox games. You can create worlds, or models, and publish them to either the Arcade or Marketplace for others to play and use. 
+
+Worldbuilder is open source, meaning anybody can contribute and add new features via GitHub, and polls are often hosted within the Discord server to determine the direction of the game or whether new features are added. As it is open source, it will also remain free, forever. There will never be any subscriptions or payments required, no premium currency, and no in-game purchases whatsoever.
+
+The game’s social features allow players to upload their Worlds or Models to the Arcade or Marketplace for others to enjoy, as well as customise their profiles with custom profile pictures or banners, organise their uploaded worlds or models into folders, and make posts on their profile. Players can also like, dislike, or favourite worlds/models/posts.
+
+The game’s architecture is heavily data-driven, meaning adding extra content is very easy. You can add your own color palettes, maps, mods, or even resource packs to customise your game.
+
 Later on, you'll be able to export your worlds as separate executables/games to potentially publish, so you can use Worldbuilder as your own game engine, with no royalties required.
-It also has a MS-Paint, hand-drawn aesthetic.
 
 Join the Discord server: https://discord.com/invite/akwqENkYBv
 

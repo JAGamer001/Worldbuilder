@@ -35,7 +35,6 @@ func category_setup():
 			
 			var section_label := section.get_node("Label")
 			section_label.text = data
-	
 	print("all categories and sections are now populated")
 
 func toolbox_setup():
@@ -68,12 +67,12 @@ func toolbox_setup():
 				continue
 			
 			var section = category.get_node_or_null("SectionContainer/" + section_name)
-
+			
 			if section == null:
 				push_error("the section " + section_name + " doesn't exist, idiot, im going to the next thing")
 				file_name = dir.get_next()
 				continue
-
+			
 			var grid = section.get_node("GridContainer")
 			
 			if section == null:
@@ -149,5 +148,4 @@ func color_setup():
 				
 				node.icon = load("res://textures/colorPreview.png")
 				node.add_theme_color_override("icon_normal_color", Color(str(hex)))
-	
 	print("colors are now populated")

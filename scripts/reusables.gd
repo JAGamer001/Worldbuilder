@@ -11,13 +11,18 @@ func load_json_file(file):
 	var error := json.parse(dir.get_as_text())
 	
 	if error != OK:
-		push_error("sum bs json error at %d: %s" % [
+		push_error("sum bs json error for the file " + file + " at %d: %s" % [
 			json.get_error_line(),
 			json.get_error_message()
 		])
 		return
 	
 	return json.data
+
+func create_folder(dir, folder_name):
+	if not dir.dir_exists(folder_name):
+		print("no " + folder_name + " folder, making one now")
+		dir.make_dir(folder_name)
 
 func load_folder(folder_dir: String, deep: bool):
 	pass

@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://2qyinr0vkv33"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_r01qh"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_oyk0l"]
+
+[node name="Block" type="RigidBody3D" unique_id=357407388]
+freeze = true
+
+[node name="Collider" type="CollisionShape3D" parent="." unique_id=181554348]
+shape = SubResource("BoxShape3D_r01qh")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1552850642]
+mesh = SubResource("BoxMesh_oyk0l")

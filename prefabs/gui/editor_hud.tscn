@@ -1,6 +1,5 @@
 [gd_scene format=3 uid="uid://cv7y1th0xkkyx"]
 
-[ext_resource type="Script" uid="uid://dcy3eflysbgsq" path="res://scripts/editor_hud.gd" id="1_j4v8q"]
 [ext_resource type="Texture2D" uid="uid://cc5tqww81877j" path="res://textures/icons/play.png" id="2_hbk7p"]
 [ext_resource type="Script" uid="uid://7343rk43hfbg" path="res://scripts/toolbox.gd" id="2_w8140"]
 [ext_resource type="Texture2D" uid="uid://yp7iu0iujwaq" path="res://textures/icons/undo.png" id="3_o7so7"]
@@ -25,7 +24,6 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_j4v8q")
 
 [node name="Toolbox" type="TabContainer" parent="." unique_id=1792499092]
 layout_mode = 1
@@ -33,13 +31,10 @@ anchors_preset = 11
 anchor_left = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -508.0
+offset_left = -502.0
 grow_horizontal = 0
 grow_vertical = 2
 theme = ExtResource("10_j4v8q")
-theme_override_constants/side_margin = 0
-theme_override_constants/icon_max_width = 30
-tab_alignment = 2
 script = ExtResource("2_w8140")
 
 [node name="Toolbar" type="HBoxContainer" parent="." unique_id=287324576]

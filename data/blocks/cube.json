@@ -1,6 +1,7 @@
 {
 	"name":"Cube",
-	"model":"cube.glb",
+	"model":"blocks/cube.obj",
 	"category":"Shapes",
-	"section":"Basic"
+	"section":"Basic",
+	"scaleAxis":"xyz"
 }

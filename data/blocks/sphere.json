@@ -1,0 +1,7 @@
+{
+	"name":"Sphere",
+	"model":"blocks/sphere.obj",
+	"category":"Shapes",
+	"section":"Basic",
+	"scaleAxis":"xyz"
+}

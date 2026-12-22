@@ -1,0 +1,7 @@
+{
+	"name":"Wedge",
+	"model":"blocks/wedge.obj",
+	"category":"Shapes",
+	"section":"Basic",
+	"scaleAxis":"xyz"
+}

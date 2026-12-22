@@ -1,0 +1,7 @@
+{
+	"name":"Cylinder",
+	"model":"blocks/cylinder.obj",
+	"category":"Shapes",
+	"section":"Basic",
+	"scaleAxis":"xyz"
+}

@@ -1,0 +1,7 @@
+{
+	"name":"Wedge Inner Corner",
+	"model":"blocks/wedgeInner.obj",
+	"category":"Shapes",
+	"section":"Basic",
+	"scaleAxis":"xyz"
+}

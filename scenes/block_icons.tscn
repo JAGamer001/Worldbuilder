@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cwe43ch4psr7o"]
+
+[node name="BlockIconGenerator" type="Node3D" unique_id=1537776324]
+
+[node name="Viewport" type="SubViewport" parent="." unique_id=1593228041]
+size = Vector2i(256, 256)
+
+[node name="Camera" type="Camera3D" parent="Viewport" unique_id=595475931]
+transform = Transform3D(0.7071068, -0.5, 0.5, 0, 0.7071068, 0.70710677, -0.7071068, -0.5, 0.5, 1.9757936, 2.7842329, 1.9757936)
+projection = 1
+size = 2.0
+
+[node name="Sun" type="DirectionalLight3D" parent="Viewport" unique_id=908169295]
+transform = Transform3D(0.9659258, -0.25000003, 0.06698731, 0, 0.25881907, 0.9659258, -0.258819, -0.93301266, 0.25000003, 0, 0, 0)
+
+[node name="Model" type="MeshInstance3D" parent="Viewport" unique_id=56809489]

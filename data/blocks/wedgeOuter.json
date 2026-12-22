@@ -1,0 +1,7 @@
+{
+	"name":"Wedge Outer Corner",
+	"model":"blocks/wedgeOuter.obj",
+	"category":"Shapes",
+	"section":"Basic",
+	"scaleAxis":"xyz"
+}

@@ -7,7 +7,15 @@
 				"Basic",
 			]
 	},
-		{
+	{
+		"name":"Props",
+		"icon":"icons/shapes.png",
+		"sections":
+			[
+				"WIP",
+			]
+	},
+	{
 		"name":"Colors",
 		"icon":"icons/paint.png",
 		"sections":
@@ -16,7 +24,7 @@
 	},
 	{
 		"name":"Textures",
-		"icon":"icons/shapes.png",
+		"icon":"icons/trowel.png",
 		"sections":
 			[
 				"WIP"
