@@ -9,10 +9,52 @@
 	},
 	{
 		"name":"Props",
+		"icon":"icons/chair.png",
+		"sections":
+			[
+				"Hobbies",
+				"Clutter",
+				"Food",
+				"Furniture & Appliances",
+				"Outdoors",
+				"Tools & Weapons",
+				"Miscellaneous"
+			]
+	},
+	{
+		"name":"Action",
+		"icon":"icons/wheel.png",
+		"sections":
+			[
+				"World-Altering Blocks",
+				"Wheels",
+				"Flying Blocks",
+				"Mechanisms"
+			]
+	},
+	{
+		"name":"Characters",
 		"icon":"icons/shapes.png",
 		"sections":
 			[
-				"WIP",
+				"Characters",
+				"Heads & Torsos",
+				"Limbs",
+				"Eyes",
+				"Noses",
+				"Mouths",
+				"Hair & Facial Hair",
+			]
+	},
+	{
+		"name":"Apparel",
+		"icon":"icons/shirt.png",
+		"sections":
+			[
+				"Torso Accessories",
+				"Limb Accessories",
+				"Facewear",
+				"Hats",
 			]
 	},
 	{
@@ -32,7 +74,7 @@
 	},
 	{
 		"name":"Materials",
-		"icon":"icons/shapes.png",
+		"icon":"icons/bricks.png",
 		"sections":
 			[
 				"WIP"

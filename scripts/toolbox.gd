@@ -24,6 +24,7 @@ func category_setup():
 		node.name = str(category.get("name", "nullString"))
 		add_child(node)
 		set_tab_icon(get_tab_count() - 1, load(icon_file))
+		set_tab_title(get_tab_count() - 1, "")
 		
 		var sections = category.get("sections", [])
 		
